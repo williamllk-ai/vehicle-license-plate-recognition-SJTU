@@ -1,0 +1,7 @@
+ultralytics==8.4.0
+onnxruntime==1.32.0
+onnx
+opencv-python>=4.6
+numpy
+Pillow
+matplotlib

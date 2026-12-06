@@ -1,0 +1,17 @@
+{
+  "detector": "hyperlpr",
+  "ocr": "adapter",
+  "validation": {
+    "images": 147,
+    "positives": 147,
+    "median_ms": 66.85770000331104,
+    "tp": 146,
+    "fp": 2,
+    "recall": 0.9931972789115646,
+    "precision": 0.9864864864864865,
+    "corner_error": 0.02270338877675978,
+    "exact": 108,
+    "exact_rate": 0.7346938775510204,
+    "cer": 0.06997084548104957
+  }
+}

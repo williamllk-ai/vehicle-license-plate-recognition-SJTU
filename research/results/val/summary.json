@@ -1,0 +1,1436 @@
+{
+  "detection": {
+    "hyperlpr": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 36.400699988007545,
+        "tp": 147,
+        "fp": 4,
+        "recall": 1.0,
+        "precision": 0.9735099337748344,
+        "corner_error": 0.024099252277745065
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 23.196400026790798,
+          "tp": 79,
+          "fp": 3,
+          "recall": 1.0,
+          "precision": 0.9634146341463414,
+          "corner_error": 0.0257631883632309
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 38.05185004603118,
+          "tp": 68,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.9855072463768116,
+          "corner_error": 0.022166150060783568
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 34.98969995416701,
+          "tp": 107,
+          "fp": 4,
+          "recall": 1.0,
+          "precision": 0.963963963963964,
+          "corner_error": 0.025223143565502187
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 38.61830005189404,
+          "tp": 40,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "corner_error": 0.02109284308299475
+        }
+      }
+    },
+    "yolo26": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 65.21839997731149,
+        "tp": 144,
+        "fp": 8,
+        "recall": 0.9795918367346939,
+        "precision": 0.9473684210526315,
+        "corner_error": 0.04577707264209748
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 66.84570002835244,
+          "tp": 77,
+          "fp": 6,
+          "recall": 0.9746835443037974,
+          "precision": 0.927710843373494,
+          "corner_error": 0.04872949791884404
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 64.15205000666901,
+          "tp": 67,
+          "fp": 2,
+          "recall": 0.9852941176470589,
+          "precision": 0.9710144927536232,
+          "corner_error": 0.04238398687628426
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 64.89169993437827,
+          "tp": 104,
+          "fp": 7,
+          "recall": 0.9719626168224299,
+          "precision": 0.9369369369369369,
+          "corner_error": 0.04823762618821682
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 65.57094992604107,
+          "tp": 40,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.975609756097561,
+          "corner_error": 0.039379633422187164
+        }
+      }
+    }
+  },
+  "ocr": {
+    "hyperlpr": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 15.007399953901768,
+        "exact": 87,
+        "exact_rate": 0.5918367346938775,
+        "cer": 0.10884353741496598
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 14.9165999609977,
+          "exact": 49,
+          "exact_rate": 0.620253164556962,
+          "cer": 0.08499095840867993
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 15.09609998902306,
+          "exact": 38,
+          "exact_rate": 0.5588235294117647,
+          "cer": 0.13655462184873948
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 14.883399941027164,
+          "exact": 58,
+          "exact_rate": 0.5420560747663551,
+          "cer": 0.1308411214953271
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 15.267450013197958,
+          "exact": 29,
+          "exact_rate": 0.725,
+          "cer": 0.05
+        }
+      }
+    },
+    "multiview": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 45.495100086554885,
+        "exact": 86,
+        "exact_rate": 0.5850340136054422,
+        "cer": 0.10884353741496598
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 45.201299944892526,
+          "exact": 49,
+          "exact_rate": 0.620253164556962,
+          "cer": 0.08499095840867993
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 45.53100001066923,
+          "exact": 37,
+          "exact_rate": 0.5441176470588235,
+          "cer": 0.13655462184873948
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 45.495100086554885,
+          "exact": 58,
+          "exact_rate": 0.5420560747663551,
+          "cer": 0.1308411214953271
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 45.43724999530241,
+          "exact": 28,
+          "exact_rate": 0.7,
+          "cer": 0.05
+        }
+      }
+    },
+    "adapter": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 14.287000056356192,
+        "exact": 113,
+        "exact_rate": 0.7687074829931972,
+        "cer": 0.06511175898931001
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 14.41589999012649,
+          "exact": 66,
+          "exact_rate": 0.8354430379746836,
+          "cer": 0.045207956600361664
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 14.131050033029169,
+          "exact": 47,
+          "exact_rate": 0.6911764705882353,
+          "cer": 0.08823529411764706
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 14.253999921493232,
+          "exact": 81,
+          "exact_rate": 0.7570093457943925,
+          "cer": 0.07610146862483311
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 14.568149985279888,
+          "exact": 32,
+          "exact_rate": 0.8,
+          "cer": 0.03571428571428571
+        }
+      }
+    },
+    "bigru": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 10.041799978353083,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "cer": 0.5383867832847424
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 10.186900035478175,
+          "exact": 0,
+          "exact_rate": 0.0,
+          "cer": 0.5027124773960217
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 9.90534998709336,
+          "exact": 0,
+          "exact_rate": 0.0,
+          "cer": 0.5798319327731093
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 10.041699977591634,
+          "exact": 0,
+          "exact_rate": 0.0,
+          "cer": 0.5020026702269693
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 10.0955999805592,
+          "exact": 0,
+          "exact_rate": 0.0,
+          "cer": 0.6357142857142857
+        }
+      }
+    },
+    "transformer": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 4.849900025874376,
+        "exact": 68,
+        "exact_rate": 0.46258503401360546,
+        "cer": 0.16229348882410108
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 4.739399999380112,
+          "exact": 41,
+          "exact_rate": 0.5189873417721519,
+          "cer": 0.16636528028933092
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 5.009900021832436,
+          "exact": 27,
+          "exact_rate": 0.39705882352941174,
+          "cer": 0.15756302521008403
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 4.7781000612303615,
+          "exact": 65,
+          "exact_rate": 0.6074766355140186,
+          "cer": 0.11882510013351134
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 5.030600063037127,
+          "exact": 3,
+          "exact_rate": 0.075,
+          "cer": 0.2785714285714286
+        }
+      }
+    },
+    "bigru_syn": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 9.561100043356419,
+        "exact": 66,
+        "exact_rate": 0.4489795918367347,
+        "cer": 0.16229348882410108
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 9.761100052855909,
+          "exact": 41,
+          "exact_rate": 0.5189873417721519,
+          "cer": 0.13924050632911392
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 9.406749974004924,
+          "exact": 25,
+          "exact_rate": 0.36764705882352944,
+          "cer": 0.18907563025210083
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 9.700800059363246,
+          "exact": 58,
+          "exact_rate": 0.5420560747663551,
+          "cer": 0.14419225634178906
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 9.21614997787401,
+          "exact": 8,
+          "exact_rate": 0.2,
+          "cer": 0.21071428571428572
+        }
+      }
+    },
+    "transformer_syn": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 5.605499958619475,
+        "exact": 64,
+        "exact_rate": 0.43537414965986393,
+        "cer": 0.184645286686103
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 5.324799916706979,
+          "exact": 41,
+          "exact_rate": 0.5189873417721519,
+          "cer": 0.15913200723327306
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 5.9691499918699265,
+          "exact": 23,
+          "exact_rate": 0.3382352941176471,
+          "cer": 0.21428571428571427
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 5.425199982710183,
+          "exact": 56,
+          "exact_rate": 0.5233644859813084,
+          "cer": 0.1628838451268358
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 5.832299997564405,
+          "exact": 8,
+          "exact_rate": 0.2,
+          "cer": 0.24285714285714285
+        }
+      }
+    }
+  },
+  "pipeline": {
+    "hyperlpr-hyperlpr": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 63.5905999224633,
+        "tp": 146,
+        "fp": 2,
+        "recall": 0.9931972789115646,
+        "precision": 0.9864864864864865,
+        "corner_error": 0.02270338877675978,
+        "exact": 90,
+        "exact_rate": 0.6122448979591837,
+        "cer": 0.10301263362487852
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 61.1413000151515,
+          "tp": 79,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.9875,
+          "corner_error": 0.0257631883632309,
+          "exact": 50,
+          "exact_rate": 0.6329113924050633,
+          "cer": 0.07775768535262206
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 66.34645001031458,
+          "tp": 67,
+          "fp": 1,
+          "recall": 0.9852941176470589,
+          "precision": 0.9852941176470589,
+          "corner_error": 0.01909556538375652,
+          "exact": 40,
+          "exact_rate": 0.5882352941176471,
+          "cer": 0.1323529411764706
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 63.697800040245056,
+          "tp": 106,
+          "fp": 2,
+          "recall": 0.9906542056074766,
+          "precision": 0.9814814814814815,
+          "corner_error": 0.023311141868746582,
+          "exact": 62,
+          "exact_rate": 0.5794392523364486,
+          "cer": 0.12149532710280374
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 63.06635000510141,
+          "tp": 40,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "corner_error": 0.02109284308299475,
+          "exact": 28,
+          "exact_rate": 0.7,
+          "cer": 0.05357142857142857
+        }
+      }
+    },
+    "hyperlpr-multiview": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 95.16739996615797,
+        "tp": 146,
+        "fp": 2,
+        "recall": 0.9931972789115646,
+        "precision": 0.9864864864864865,
+        "corner_error": 0.02270338877675978,
+        "exact": 90,
+        "exact_rate": 0.6122448979591837,
+        "cer": 0.10301263362487852
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 91.10069996677339,
+          "tp": 79,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.9875,
+          "corner_error": 0.0257631883632309,
+          "exact": 50,
+          "exact_rate": 0.6329113924050633,
+          "cer": 0.07956600361663653
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 98.19359995890409,
+          "tp": 67,
+          "fp": 1,
+          "recall": 0.9852941176470589,
+          "precision": 0.9852941176470589,
+          "corner_error": 0.01909556538375652,
+          "exact": 40,
+          "exact_rate": 0.5882352941176471,
+          "cer": 0.13025210084033614
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 95.29970004223287,
+          "tp": 106,
+          "fp": 2,
+          "recall": 0.9906542056074766,
+          "precision": 0.9814814814814815,
+          "corner_error": 0.023311141868746582,
+          "exact": 62,
+          "exact_rate": 0.5794392523364486,
+          "cer": 0.12149532710280374
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 92.37004996975884,
+          "tp": 40,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "corner_error": 0.02109284308299475,
+          "exact": 28,
+          "exact_rate": 0.7,
+          "cer": 0.05357142857142857
+        }
+      }
+    },
+    "hyperlpr-adapter": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 66.85770000331104,
+        "tp": 146,
+        "fp": 2,
+        "recall": 0.9931972789115646,
+        "precision": 0.9864864864864865,
+        "corner_error": 0.02270338877675978,
+        "exact": 108,
+        "exact_rate": 0.7346938775510204,
+        "cer": 0.06997084548104957
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 77.64040003530681,
+          "tp": 79,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.9875,
+          "corner_error": 0.0257631883632309,
+          "exact": 63,
+          "exact_rate": 0.7974683544303798,
+          "cer": 0.03616636528028933
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 63.607299991417676,
+          "tp": 67,
+          "fp": 1,
+          "recall": 0.9852941176470589,
+          "precision": 0.9852941176470589,
+          "corner_error": 0.01909556538375652,
+          "exact": 45,
+          "exact_rate": 0.6617647058823529,
+          "cer": 0.1092436974789916
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 67.38870008848608,
+          "tp": 106,
+          "fp": 2,
+          "recall": 0.9906542056074766,
+          "precision": 0.9814814814814815,
+          "corner_error": 0.023311141868746582,
+          "exact": 80,
+          "exact_rate": 0.7476635514018691,
+          "cer": 0.0774365821094793
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 66.75065000308678,
+          "tp": 40,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "corner_error": 0.02109284308299475,
+          "exact": 28,
+          "exact_rate": 0.7,
+          "cer": 0.05
+        }
+      }
+    },
+    "hyperlpr-bigru": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 52.96569992788136,
+        "tp": 142,
+        "fp": 1,
+        "recall": 0.9659863945578231,
+        "precision": 0.993006993006993,
+        "corner_error": 0.022493630242999423,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "cer": 0.543245869776482
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 53.75710001681,
+          "tp": 76,
+          "fp": 0,
+          "recall": 0.9620253164556962,
+          "precision": 1.0,
+          "corner_error": 0.02540422067787428,
+          "exact": 0,
+          "exact_rate": 0.0,
+          "cer": 0.5207956600361664
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 51.83134996332228,
+          "tp": 66,
+          "fp": 1,
+          "recall": 0.9705882352941176,
+          "precision": 0.9850746268656716,
+          "corner_error": 0.019142041257385962,
+          "exact": 0,
+          "exact_rate": 0.0,
+          "cer": 0.569327731092437
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 52.96569992788136,
+          "tp": 105,
+          "fp": 1,
+          "recall": 0.9813084112149533,
+          "precision": 0.9905660377358491,
+          "corner_error": 0.023384815665192522,
+          "exact": 0,
+          "exact_rate": 0.0,
+          "cer": 0.5046728971962616
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 53.02024999400601,
+          "tp": 37,
+          "fp": 0,
+          "recall": 0.925,
+          "precision": 1.0,
+          "corner_error": 0.019964590531370365,
+          "exact": 0,
+          "exact_rate": 0.0,
+          "cer": 0.6464285714285715
+        }
+      }
+    },
+    "hyperlpr-transformer": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 47.342600068077445,
+        "tp": 147,
+        "fp": 4,
+        "recall": 1.0,
+        "precision": 0.9735099337748344,
+        "corner_error": 0.024099252277745065,
+        "exact": 58,
+        "exact_rate": 0.3945578231292517,
+        "cer": 0.15937803692905733
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 48.12289995606989,
+          "tp": 79,
+          "fp": 3,
+          "recall": 1.0,
+          "precision": 0.9634146341463414,
+          "corner_error": 0.0257631883632309,
+          "exact": 39,
+          "exact_rate": 0.4936708860759494,
+          "cer": 0.14828209764918626
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 47.23074997309595,
+          "tp": 68,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.9855072463768116,
+          "corner_error": 0.022166150060783568,
+          "exact": 19,
+          "exact_rate": 0.27941176470588236,
+          "cer": 0.1722689075630252
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 47.54429997410625,
+          "tp": 107,
+          "fp": 4,
+          "recall": 1.0,
+          "precision": 0.963963963963964,
+          "corner_error": 0.025223143565502187,
+          "exact": 52,
+          "exact_rate": 0.48598130841121495,
+          "cer": 0.12817089452603472
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 46.4716000133194,
+          "tp": 40,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "corner_error": 0.02109284308299475,
+          "exact": 6,
+          "exact_rate": 0.15,
+          "cer": 0.24285714285714285
+        }
+      }
+    },
+    "hyperlpr-bigru_syn": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 52.720299921929836,
+        "tp": 147,
+        "fp": 2,
+        "recall": 1.0,
+        "precision": 0.9865771812080537,
+        "corner_error": 0.024099252277745065,
+        "exact": 58,
+        "exact_rate": 0.3945578231292517,
+        "cer": 0.14480077745383868
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 52.928099990822375,
+          "tp": 79,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.9875,
+          "corner_error": 0.0257631883632309,
+          "exact": 39,
+          "exact_rate": 0.4936708860759494,
+          "cer": 0.11934900542495479
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 51.77279998315498,
+          "tp": 68,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.9855072463768116,
+          "corner_error": 0.022166150060783568,
+          "exact": 19,
+          "exact_rate": 0.27941176470588236,
+          "cer": 0.17436974789915966
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 52.720299921929836,
+          "tp": 107,
+          "fp": 2,
+          "recall": 1.0,
+          "precision": 0.981651376146789,
+          "corner_error": 0.025223143565502187,
+          "exact": 49,
+          "exact_rate": 0.45794392523364486,
+          "cer": 0.1295060080106809
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 53.02195000695065,
+          "tp": 40,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "corner_error": 0.02109284308299475,
+          "exact": 9,
+          "exact_rate": 0.225,
+          "cer": 0.18571428571428572
+        }
+      }
+    },
+    "hyperlpr-transformer_syn": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 48.48720005247742,
+        "tp": 146,
+        "fp": 3,
+        "recall": 0.9931972789115646,
+        "precision": 0.9798657718120806,
+        "corner_error": 0.02270338877675978,
+        "exact": 54,
+        "exact_rate": 0.3673469387755102,
+        "cer": 0.17589893100097181
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 48.48720005247742,
+          "tp": 79,
+          "fp": 2,
+          "recall": 1.0,
+          "precision": 0.9753086419753086,
+          "corner_error": 0.0257631883632309,
+          "exact": 36,
+          "exact_rate": 0.45569620253164556,
+          "cer": 0.15009041591320071
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 48.47689997404814,
+          "tp": 67,
+          "fp": 1,
+          "recall": 0.9852941176470589,
+          "precision": 0.9852941176470589,
+          "corner_error": 0.01909556538375652,
+          "exact": 18,
+          "exact_rate": 0.2647058823529412,
+          "cer": 0.20588235294117646
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 48.67349995765835,
+          "tp": 106,
+          "fp": 3,
+          "recall": 0.9906542056074766,
+          "precision": 0.9724770642201835,
+          "corner_error": 0.023311141868746582,
+          "exact": 48,
+          "exact_rate": 0.4485981308411215,
+          "cer": 0.15353805073431243
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 48.21460001403466,
+          "tp": 40,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "corner_error": 0.02109284308299475,
+          "exact": 6,
+          "exact_rate": 0.15,
+          "cer": 0.2357142857142857
+        }
+      }
+    },
+    "yolo26-hyperlpr": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 98.39529998134822,
+        "tp": 144,
+        "fp": 8,
+        "recall": 0.9795918367346939,
+        "precision": 0.9473684210526315,
+        "corner_error": 0.04577707264209748,
+        "exact": 61,
+        "exact_rate": 0.41496598639455784,
+        "cer": 0.1661807580174927
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 98.53820002172142,
+          "tp": 77,
+          "fp": 6,
+          "recall": 0.9746835443037974,
+          "precision": 0.927710843373494,
+          "corner_error": 0.04872949791884404,
+          "exact": 35,
+          "exact_rate": 0.4430379746835443,
+          "cer": 0.14466546112115733
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 96.71875002095476,
+          "tp": 67,
+          "fp": 2,
+          "recall": 0.9852941176470589,
+          "precision": 0.9710144927536232,
+          "corner_error": 0.04238398687628426,
+          "exact": 26,
+          "exact_rate": 0.38235294117647056,
+          "cer": 0.19117647058823528
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 98.53820002172142,
+          "tp": 104,
+          "fp": 7,
+          "recall": 0.9719626168224299,
+          "precision": 0.9369369369369369,
+          "corner_error": 0.04823762618821682,
+          "exact": 41,
+          "exact_rate": 0.38317757009345793,
+          "cer": 0.1882510013351135
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 97.15899999719113,
+          "tp": 40,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.975609756097561,
+          "corner_error": 0.039379633422187164,
+          "exact": 20,
+          "exact_rate": 0.5,
+          "cer": 0.10714285714285714
+        }
+      }
+    },
+    "yolo26-multiview": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 124.937399988994,
+        "tp": 144,
+        "fp": 8,
+        "recall": 0.9795918367346939,
+        "precision": 0.9473684210526315,
+        "corner_error": 0.04577707264209748,
+        "exact": 60,
+        "exact_rate": 0.40816326530612246,
+        "cer": 0.16812439261418854
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 124.72249998245388,
+          "tp": 77,
+          "fp": 6,
+          "recall": 0.9746835443037974,
+          "precision": 0.927710843373494,
+          "corner_error": 0.04872949791884404,
+          "exact": 34,
+          "exact_rate": 0.43037974683544306,
+          "cer": 0.14828209764918626
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 125.71944994851947,
+          "tp": 67,
+          "fp": 2,
+          "recall": 0.9852941176470589,
+          "precision": 0.9710144927536232,
+          "corner_error": 0.04238398687628426,
+          "exact": 26,
+          "exact_rate": 0.38235294117647056,
+          "cer": 0.19117647058823528
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 124.4777999818325,
+          "tp": 104,
+          "fp": 7,
+          "recall": 0.9719626168224299,
+          "precision": 0.9369369369369369,
+          "corner_error": 0.04823762618821682,
+          "exact": 40,
+          "exact_rate": 0.37383177570093457,
+          "cer": 0.19359145527369825
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 125.95614994643256,
+          "tp": 40,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.975609756097561,
+          "corner_error": 0.039379633422187164,
+          "exact": 20,
+          "exact_rate": 0.5,
+          "cer": 0.1
+        }
+      }
+    },
+    "yolo26-adapter": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 96.70980006922036,
+        "tp": 144,
+        "fp": 8,
+        "recall": 0.9795918367346939,
+        "precision": 0.9473684210526315,
+        "corner_error": 0.04577707264209748,
+        "exact": 93,
+        "exact_rate": 0.6326530612244898,
+        "cer": 0.10689990281827016
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 96.57400008291006,
+          "tp": 77,
+          "fp": 6,
+          "recall": 0.9746835443037974,
+          "precision": 0.927710843373494,
+          "corner_error": 0.04872949791884404,
+          "exact": 53,
+          "exact_rate": 0.6708860759493671,
+          "cer": 0.08860759493670886
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 96.7911000479944,
+          "tp": 67,
+          "fp": 2,
+          "recall": 0.9852941176470589,
+          "precision": 0.9710144927536232,
+          "corner_error": 0.04238398687628426,
+          "exact": 40,
+          "exact_rate": 0.5882352941176471,
+          "cer": 0.12815126050420167
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 96.17240005172789,
+          "tp": 104,
+          "fp": 7,
+          "recall": 0.9719626168224299,
+          "precision": 0.9369369369369369,
+          "corner_error": 0.04823762618821682,
+          "exact": 71,
+          "exact_rate": 0.6635514018691588,
+          "cer": 0.11348464619492657
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 100.10239999974146,
+          "tp": 40,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.975609756097561,
+          "corner_error": 0.039379633422187164,
+          "exact": 22,
+          "exact_rate": 0.55,
+          "cer": 0.08928571428571429
+        }
+      }
+    },
+    "yolo26-bigru": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 81.1214999994263,
+        "tp": 110,
+        "fp": 2,
+        "recall": 0.7482993197278912,
+        "precision": 0.9821428571428571,
+        "corner_error": 0.040661706428655735,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "cer": 0.718172983479106
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 81.58600004389882,
+          "tp": 60,
+          "fp": 1,
+          "recall": 0.759493670886076,
+          "precision": 0.9836065573770492,
+          "corner_error": 0.044459001431450214,
+          "exact": 0,
+          "exact_rate": 0.0,
+          "cer": 0.6943942133815552
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 80.33439994323999,
+          "tp": 50,
+          "fp": 1,
+          "recall": 0.7352941176470589,
+          "precision": 0.9803921568627451,
+          "corner_error": 0.03610495242530235,
+          "exact": 0,
+          "exact_rate": 0.0,
+          "cer": 0.7457983193277311
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 80.92640002723783,
+          "tp": 77,
+          "fp": 2,
+          "recall": 0.719626168224299,
+          "precision": 0.9746835443037974,
+          "corner_error": 0.04092340061820013,
+          "exact": 0,
+          "exact_rate": 0.0,
+          "cer": 0.6995994659546061
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 82.06470002187416,
+          "tp": 33,
+          "fp": 0,
+          "recall": 0.825,
+          "precision": 1.0,
+          "corner_error": 0.040051086653052154,
+          "exact": 0,
+          "exact_rate": 0.0,
+          "cer": 0.7678571428571429
+        }
+      }
+    },
+    "yolo26-transformer": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 77.17599999159575,
+        "tp": 141,
+        "fp": 7,
+        "recall": 0.9591836734693877,
+        "precision": 0.9527027027027027,
+        "corner_error": 0.04541229889740055,
+        "exact": 23,
+        "exact_rate": 0.1564625850340136,
+        "cer": 0.3858114674441205
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 77.32139993458986,
+          "tp": 76,
+          "fp": 6,
+          "recall": 0.9620253164556962,
+          "precision": 0.926829268292683,
+          "corner_error": 0.0479570208653525,
+          "exact": 13,
+          "exact_rate": 0.16455696202531644,
+          "cer": 0.3996383363471971
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 76.99820003472269,
+          "tp": 65,
+          "fp": 1,
+          "recall": 0.9558823529411765,
+          "precision": 0.9848484848484849,
+          "corner_error": 0.042436931673333664,
+          "exact": 10,
+          "exact_rate": 0.14705882352941177,
+          "cer": 0.3697478991596639
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 77.09879998583347,
+          "tp": 101,
+          "fp": 6,
+          "recall": 0.9439252336448598,
+          "precision": 0.9439252336448598,
+          "corner_error": 0.047801473343029616,
+          "exact": 22,
+          "exact_rate": 0.205607476635514,
+          "cer": 0.3538050734312417
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 77.48409995110705,
+          "tp": 40,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.975609756097561,
+          "corner_error": 0.039379633422187164,
+          "exact": 1,
+          "exact_rate": 0.025,
+          "cer": 0.4714285714285714
+        }
+      }
+    },
+    "yolo26-bigru_syn": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 83.1694999942556,
+        "tp": 138,
+        "fp": 8,
+        "recall": 0.9387755102040817,
+        "precision": 0.9452054794520548,
+        "corner_error": 0.04244043221685643,
+        "exact": 18,
+        "exact_rate": 0.12244897959183673,
+        "cer": 0.36151603498542273
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 82.46599999256432,
+          "tp": 74,
+          "fp": 6,
+          "recall": 0.9367088607594937,
+          "precision": 0.925,
+          "corner_error": 0.04697396872731587,
+          "exact": 13,
+          "exact_rate": 0.16455696202531644,
+          "cer": 0.3688969258589512
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 83.20900000398979,
+          "tp": 64,
+          "fp": 2,
+          "recall": 0.9411764705882353,
+          "precision": 0.9696969696969697,
+          "corner_error": 0.0371985306266377,
+          "exact": 5,
+          "exact_rate": 0.07352941176470588,
+          "cer": 0.35294117647058826
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 83.1694999942556,
+          "tp": 98,
+          "fp": 7,
+          "recall": 0.9158878504672897,
+          "precision": 0.9333333333333333,
+          "corner_error": 0.04368973784733369,
+          "exact": 16,
+          "exact_rate": 0.14953271028037382,
+          "cer": 0.35113484646194926
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 83.2329000113532,
+          "tp": 40,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.975609756097561,
+          "corner_error": 0.039379633422187164,
+          "exact": 2,
+          "exact_rate": 0.05,
+          "cer": 0.3892857142857143
+        }
+      }
+    },
+    "yolo26-transformer_syn": {
+      "overall": {
+        "images": 147,
+        "positives": 147,
+        "median_ms": 78.45200004521757,
+        "tp": 144,
+        "fp": 8,
+        "recall": 0.9795918367346939,
+        "precision": 0.9473684210526315,
+        "corner_error": 0.04577707264209748,
+        "exact": 19,
+        "exact_rate": 0.1292517006802721,
+        "cer": 0.3654033041788144
+      },
+      "categories": {
+        "ccpd_fn": {
+          "images": 79,
+          "positives": 79,
+          "median_ms": 78.05989996995777,
+          "tp": 77,
+          "fp": 6,
+          "recall": 0.9746835443037974,
+          "precision": 0.927710843373494,
+          "corner_error": 0.04872949791884404,
+          "exact": 14,
+          "exact_rate": 0.17721518987341772,
+          "cer": 0.379746835443038
+        },
+        "ccpd_challenge": {
+          "images": 68,
+          "positives": 68,
+          "median_ms": 78.89314997009933,
+          "tp": 67,
+          "fp": 2,
+          "recall": 0.9852941176470589,
+          "precision": 0.9710144927536232,
+          "corner_error": 0.04238398687628426,
+          "exact": 5,
+          "exact_rate": 0.07352941176470588,
+          "cer": 0.3487394957983193
+        }
+      },
+      "prefixes": {
+        "wan_A": {
+          "images": 107,
+          "positives": 107,
+          "median_ms": 78.52670003194362,
+          "tp": 104,
+          "fp": 7,
+          "recall": 0.9719626168224299,
+          "precision": 0.9369369369369369,
+          "corner_error": 0.04823762618821682,
+          "exact": 17,
+          "exact_rate": 0.1588785046728972,
+          "cer": 0.3431241655540721
+        },
+        "other": {
+          "images": 40,
+          "positives": 40,
+          "median_ms": 78.39084998704493,
+          "tp": 40,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.975609756097561,
+          "corner_error": 0.039379633422187164,
+          "exact": 2,
+          "exact_rate": 0.05,
+          "cer": 0.425
+        }
+      }
+    }
+  }
+}

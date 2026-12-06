@@ -1,0 +1,785 @@
+{
+  "selected": "linear_detected",
+  "validation": {
+    "adapter": {
+      "exact": 108,
+      "ocr_targets": 147,
+      "errors": 72,
+      "cer": 0.06997084548104957,
+      "hits": 146,
+      "extra": 2
+    },
+    "adapter_beam": {
+      "exact": 109,
+      "ocr_targets": 147,
+      "errors": 68,
+      "cer": 0.06608357628765792,
+      "hits": 146,
+      "extra": 2
+    },
+    "linear_clean": {
+      "exact": 114,
+      "ocr_targets": 147,
+      "errors": 60,
+      "cer": 0.05830903790087463,
+      "hits": 146,
+      "extra": 2
+    },
+    "linear_detected": {
+      "exact": 115,
+      "ocr_targets": 147,
+      "errors": 60,
+      "cer": 0.05830903790087463,
+      "hits": 146,
+      "extra": 2
+    },
+    "linear_aug": {
+      "exact": 115,
+      "ocr_targets": 147,
+      "errors": 60,
+      "cer": 0.05830903790087463,
+      "hits": 146,
+      "extra": 2
+    },
+    "linear_balanced": {
+      "exact": 115,
+      "ocr_targets": 147,
+      "errors": 60,
+      "cer": 0.05830903790087463,
+      "hits": 146,
+      "extra": 2
+    },
+    "context_aug": {
+      "exact": 114,
+      "ocr_targets": 147,
+      "errors": 61,
+      "cer": 0.05928085519922255,
+      "hits": 146,
+      "extra": 2
+    },
+    "context_balanced": {
+      "exact": 111,
+      "ocr_targets": 147,
+      "errors": 63,
+      "cer": 0.061224489795918366,
+      "hits": 146,
+      "extra": 2
+    },
+    "adapter_aug": {
+      "exact": 111,
+      "ocr_targets": 147,
+      "errors": 66,
+      "cer": 0.0641399416909621,
+      "hits": 146,
+      "extra": 2
+    },
+    "adapter_balanced": {
+      "exact": 111,
+      "ocr_targets": 147,
+      "errors": 65,
+      "cer": 0.06316812439261418,
+      "hits": 146,
+      "extra": 2
+    }
+  },
+  "ccpd_test_recheck": {
+    "adapter": {
+      "exact": 112,
+      "ocr_targets": 161,
+      "errors": 96,
+      "cer": 0.08518189884649512,
+      "hits": 159,
+      "extra": 2
+    },
+    "adapter_beam": {
+      "exact": 113,
+      "ocr_targets": 161,
+      "errors": 93,
+      "cer": 0.08251996450754215,
+      "hits": 159,
+      "extra": 2
+    },
+    "linear_clean": {
+      "exact": 113,
+      "ocr_targets": 161,
+      "errors": 89,
+      "cer": 0.07897071872227152,
+      "hits": 159,
+      "extra": 2
+    },
+    "linear_detected": {
+      "exact": 113,
+      "ocr_targets": 161,
+      "errors": 90,
+      "cer": 0.07985803016858918,
+      "hits": 159,
+      "extra": 2
+    },
+    "linear_aug": {
+      "exact": 113,
+      "ocr_targets": 161,
+      "errors": 88,
+      "cer": 0.07808340727595386,
+      "hits": 159,
+      "extra": 2
+    },
+    "linear_balanced": {
+      "exact": 116,
+      "ocr_targets": 161,
+      "errors": 89,
+      "cer": 0.07897071872227152,
+      "hits": 159,
+      "extra": 2
+    },
+    "context_aug": {
+      "exact": 114,
+      "ocr_targets": 161,
+      "errors": 88,
+      "cer": 0.07808340727595386,
+      "hits": 159,
+      "extra": 3
+    },
+    "context_balanced": {
+      "exact": 115,
+      "ocr_targets": 161,
+      "errors": 85,
+      "cer": 0.07542147293700088,
+      "hits": 159,
+      "extra": 2
+    },
+    "adapter_aug": {
+      "exact": 111,
+      "ocr_targets": 161,
+      "errors": 94,
+      "cer": 0.0834072759538598,
+      "hits": 159,
+      "extra": 2
+    },
+    "adapter_balanced": {
+      "exact": 111,
+      "ocr_targets": 161,
+      "errors": 91,
+      "cer": 0.08074534161490683,
+      "hits": 159,
+      "extra": 2
+    }
+  },
+  "external_recheck": {
+    "adapter": {
+      "exact": 155,
+      "ocr_targets": 192,
+      "errors": 62,
+      "cer": 0.04317548746518106,
+      "hits": 198,
+      "extra": 5
+    },
+    "adapter_beam": {
+      "exact": 160,
+      "ocr_targets": 192,
+      "errors": 56,
+      "cer": 0.03899721448467967,
+      "hits": 198,
+      "extra": 5
+    },
+    "linear_clean": {
+      "exact": 160,
+      "ocr_targets": 192,
+      "errors": 57,
+      "cer": 0.03969359331476323,
+      "hits": 198,
+      "extra": 5
+    },
+    "linear_detected": {
+      "exact": 159,
+      "ocr_targets": 192,
+      "errors": 56,
+      "cer": 0.03899721448467967,
+      "hits": 198,
+      "extra": 5
+    },
+    "linear_aug": {
+      "exact": 160,
+      "ocr_targets": 192,
+      "errors": 56,
+      "cer": 0.03899721448467967,
+      "hits": 198,
+      "extra": 5
+    },
+    "linear_balanced": {
+      "exact": 159,
+      "ocr_targets": 192,
+      "errors": 54,
+      "cer": 0.037604456824512536,
+      "hits": 198,
+      "extra": 5
+    },
+    "context_aug": {
+      "exact": 159,
+      "ocr_targets": 192,
+      "errors": 54,
+      "cer": 0.037604456824512536,
+      "hits": 198,
+      "extra": 5
+    },
+    "context_balanced": {
+      "exact": 160,
+      "ocr_targets": 192,
+      "errors": 53,
+      "cer": 0.03690807799442897,
+      "hits": 198,
+      "extra": 5
+    },
+    "adapter_aug": {
+      "exact": 159,
+      "ocr_targets": 192,
+      "errors": 57,
+      "cer": 0.03969359331476323,
+      "hits": 198,
+      "extra": 5
+    },
+    "adapter_balanced": {
+      "exact": 159,
+      "ocr_targets": 192,
+      "errors": 58,
+      "cer": 0.0403899721448468,
+      "hits": 198,
+      "extra": 5
+    }
+  },
+  "external_unseen": {
+    "adapter": {
+      "exact": 131,
+      "ocr_targets": 164,
+      "errors": 57,
+      "cer": 0.04596774193548387,
+      "hits": 162,
+      "extra": 5
+    },
+    "adapter_beam": {
+      "exact": 134,
+      "ocr_targets": 164,
+      "errors": 53,
+      "cer": 0.042741935483870966,
+      "hits": 162,
+      "extra": 5
+    },
+    "linear_clean": {
+      "exact": 133,
+      "ocr_targets": 164,
+      "errors": 55,
+      "cer": 0.04435483870967742,
+      "hits": 162,
+      "extra": 5
+    },
+    "linear_detected": {
+      "exact": 132,
+      "ocr_targets": 164,
+      "errors": 54,
+      "cer": 0.043548387096774194,
+      "hits": 162,
+      "extra": 5
+    },
+    "linear_aug": {
+      "exact": 133,
+      "ocr_targets": 164,
+      "errors": 55,
+      "cer": 0.04435483870967742,
+      "hits": 162,
+      "extra": 5
+    },
+    "linear_balanced": {
+      "exact": 132,
+      "ocr_targets": 164,
+      "errors": 53,
+      "cer": 0.042741935483870966,
+      "hits": 162,
+      "extra": 5
+    },
+    "context_aug": {
+      "exact": 132,
+      "ocr_targets": 164,
+      "errors": 53,
+      "cer": 0.042741935483870966,
+      "hits": 162,
+      "extra": 5
+    },
+    "context_balanced": {
+      "exact": 132,
+      "ocr_targets": 164,
+      "errors": 53,
+      "cer": 0.042741935483870966,
+      "hits": 162,
+      "extra": 5
+    },
+    "adapter_aug": {
+      "exact": 133,
+      "ocr_targets": 164,
+      "errors": 54,
+      "cer": 0.043548387096774194,
+      "hits": 162,
+      "extra": 5
+    },
+    "adapter_balanced": {
+      "exact": 132,
+      "ocr_targets": 164,
+      "errors": 56,
+      "cer": 0.04516129032258064,
+      "hits": 162,
+      "extra": 5
+    }
+  },
+  "external_groups": {
+    "green": {
+      "adapter": {
+        "exact": 87,
+        "ocr_targets": 91,
+        "errors": 4,
+        "cer": 0.005494505494505495,
+        "hits": 95,
+        "extra": 4
+      },
+      "adapter_beam": {
+        "exact": 87,
+        "ocr_targets": 91,
+        "errors": 4,
+        "cer": 0.005494505494505495,
+        "hits": 95,
+        "extra": 4
+      },
+      "linear_clean": {
+        "exact": 87,
+        "ocr_targets": 91,
+        "errors": 4,
+        "cer": 0.005494505494505495,
+        "hits": 95,
+        "extra": 4
+      },
+      "linear_detected": {
+        "exact": 87,
+        "ocr_targets": 91,
+        "errors": 4,
+        "cer": 0.005494505494505495,
+        "hits": 95,
+        "extra": 4
+      },
+      "linear_aug": {
+        "exact": 87,
+        "ocr_targets": 91,
+        "errors": 4,
+        "cer": 0.005494505494505495,
+        "hits": 95,
+        "extra": 4
+      },
+      "linear_balanced": {
+        "exact": 87,
+        "ocr_targets": 91,
+        "errors": 4,
+        "cer": 0.005494505494505495,
+        "hits": 95,
+        "extra": 4
+      },
+      "context_aug": {
+        "exact": 87,
+        "ocr_targets": 91,
+        "errors": 4,
+        "cer": 0.005494505494505495,
+        "hits": 95,
+        "extra": 4
+      },
+      "context_balanced": {
+        "exact": 87,
+        "ocr_targets": 91,
+        "errors": 4,
+        "cer": 0.005494505494505495,
+        "hits": 95,
+        "extra": 4
+      },
+      "adapter_aug": {
+        "exact": 87,
+        "ocr_targets": 91,
+        "errors": 4,
+        "cer": 0.005494505494505495,
+        "hits": 95,
+        "extra": 4
+      },
+      "adapter_balanced": {
+        "exact": 87,
+        "ocr_targets": 91,
+        "errors": 4,
+        "cer": 0.005494505494505495,
+        "hits": 95,
+        "extra": 4
+      }
+    },
+    "blue": {
+      "adapter": {
+        "exact": 61,
+        "ocr_targets": 90,
+        "errors": 42,
+        "cer": 0.06666666666666667,
+        "hits": 90,
+        "extra": 0
+      },
+      "adapter_beam": {
+        "exact": 66,
+        "ocr_targets": 90,
+        "errors": 36,
+        "cer": 0.05714285714285714,
+        "hits": 90,
+        "extra": 0
+      },
+      "linear_clean": {
+        "exact": 66,
+        "ocr_targets": 90,
+        "errors": 37,
+        "cer": 0.05873015873015873,
+        "hits": 90,
+        "extra": 0
+      },
+      "linear_detected": {
+        "exact": 65,
+        "ocr_targets": 90,
+        "errors": 36,
+        "cer": 0.05714285714285714,
+        "hits": 90,
+        "extra": 0
+      },
+      "linear_aug": {
+        "exact": 66,
+        "ocr_targets": 90,
+        "errors": 36,
+        "cer": 0.05714285714285714,
+        "hits": 90,
+        "extra": 0
+      },
+      "linear_balanced": {
+        "exact": 65,
+        "ocr_targets": 90,
+        "errors": 34,
+        "cer": 0.05396825396825397,
+        "hits": 90,
+        "extra": 0
+      },
+      "context_aug": {
+        "exact": 65,
+        "ocr_targets": 90,
+        "errors": 34,
+        "cer": 0.05396825396825397,
+        "hits": 90,
+        "extra": 0
+      },
+      "context_balanced": {
+        "exact": 66,
+        "ocr_targets": 90,
+        "errors": 33,
+        "cer": 0.05238095238095238,
+        "hits": 90,
+        "extra": 0
+      },
+      "adapter_aug": {
+        "exact": 65,
+        "ocr_targets": 90,
+        "errors": 37,
+        "cer": 0.05873015873015873,
+        "hits": 90,
+        "extra": 0
+      },
+      "adapter_balanced": {
+        "exact": 65,
+        "ocr_targets": 90,
+        "errors": 38,
+        "cer": 0.06031746031746032,
+        "hits": 90,
+        "extra": 0
+      }
+    },
+    "white": {
+      "adapter": {
+        "exact": 0,
+        "ocr_targets": 3,
+        "errors": 9,
+        "cer": 0.4090909090909091,
+        "hits": 2,
+        "extra": 0
+      },
+      "adapter_beam": {
+        "exact": 0,
+        "ocr_targets": 3,
+        "errors": 9,
+        "cer": 0.4090909090909091,
+        "hits": 2,
+        "extra": 0
+      },
+      "linear_clean": {
+        "exact": 0,
+        "ocr_targets": 3,
+        "errors": 9,
+        "cer": 0.4090909090909091,
+        "hits": 2,
+        "extra": 0
+      },
+      "linear_detected": {
+        "exact": 0,
+        "ocr_targets": 3,
+        "errors": 9,
+        "cer": 0.4090909090909091,
+        "hits": 2,
+        "extra": 0
+      },
+      "linear_aug": {
+        "exact": 0,
+        "ocr_targets": 3,
+        "errors": 9,
+        "cer": 0.4090909090909091,
+        "hits": 2,
+        "extra": 0
+      },
+      "linear_balanced": {
+        "exact": 0,
+        "ocr_targets": 3,
+        "errors": 9,
+        "cer": 0.4090909090909091,
+        "hits": 2,
+        "extra": 0
+      },
+      "context_aug": {
+        "exact": 0,
+        "ocr_targets": 3,
+        "errors": 9,
+        "cer": 0.4090909090909091,
+        "hits": 2,
+        "extra": 0
+      },
+      "context_balanced": {
+        "exact": 0,
+        "ocr_targets": 3,
+        "errors": 9,
+        "cer": 0.4090909090909091,
+        "hits": 2,
+        "extra": 0
+      },
+      "adapter_aug": {
+        "exact": 0,
+        "ocr_targets": 3,
+        "errors": 9,
+        "cer": 0.4090909090909091,
+        "hits": 2,
+        "extra": 0
+      },
+      "adapter_balanced": {
+        "exact": 0,
+        "ocr_targets": 3,
+        "errors": 9,
+        "cer": 0.4090909090909091,
+        "hits": 2,
+        "extra": 0
+      }
+    },
+    "yellow": {
+      "adapter": {
+        "exact": 3,
+        "ocr_targets": 3,
+        "errors": 0,
+        "cer": 0.0,
+        "hits": 7,
+        "extra": 0
+      },
+      "adapter_beam": {
+        "exact": 3,
+        "ocr_targets": 3,
+        "errors": 0,
+        "cer": 0.0,
+        "hits": 7,
+        "extra": 0
+      },
+      "linear_clean": {
+        "exact": 3,
+        "ocr_targets": 3,
+        "errors": 0,
+        "cer": 0.0,
+        "hits": 7,
+        "extra": 0
+      },
+      "linear_detected": {
+        "exact": 3,
+        "ocr_targets": 3,
+        "errors": 0,
+        "cer": 0.0,
+        "hits": 7,
+        "extra": 0
+      },
+      "linear_aug": {
+        "exact": 3,
+        "ocr_targets": 3,
+        "errors": 0,
+        "cer": 0.0,
+        "hits": 7,
+        "extra": 0
+      },
+      "linear_balanced": {
+        "exact": 3,
+        "ocr_targets": 3,
+        "errors": 0,
+        "cer": 0.0,
+        "hits": 7,
+        "extra": 0
+      },
+      "context_aug": {
+        "exact": 3,
+        "ocr_targets": 3,
+        "errors": 0,
+        "cer": 0.0,
+        "hits": 7,
+        "extra": 0
+      },
+      "context_balanced": {
+        "exact": 3,
+        "ocr_targets": 3,
+        "errors": 0,
+        "cer": 0.0,
+        "hits": 7,
+        "extra": 0
+      },
+      "adapter_aug": {
+        "exact": 3,
+        "ocr_targets": 3,
+        "errors": 0,
+        "cer": 0.0,
+        "hits": 7,
+        "extra": 0
+      },
+      "adapter_balanced": {
+        "exact": 3,
+        "ocr_targets": 3,
+        "errors": 0,
+        "cer": 0.0,
+        "hits": 7,
+        "extra": 0
+      }
+    },
+    "special": {
+      "adapter": {
+        "exact": 4,
+        "ocr_targets": 5,
+        "errors": 7,
+        "cer": 0.2,
+        "hits": 4,
+        "extra": 1
+      },
+      "adapter_beam": {
+        "exact": 4,
+        "ocr_targets": 5,
+        "errors": 7,
+        "cer": 0.2,
+        "hits": 4,
+        "extra": 1
+      },
+      "linear_clean": {
+        "exact": 4,
+        "ocr_targets": 5,
+        "errors": 7,
+        "cer": 0.2,
+        "hits": 4,
+        "extra": 1
+      },
+      "linear_detected": {
+        "exact": 4,
+        "ocr_targets": 5,
+        "errors": 7,
+        "cer": 0.2,
+        "hits": 4,
+        "extra": 1
+      },
+      "linear_aug": {
+        "exact": 4,
+        "ocr_targets": 5,
+        "errors": 7,
+        "cer": 0.2,
+        "hits": 4,
+        "extra": 1
+      },
+      "linear_balanced": {
+        "exact": 4,
+        "ocr_targets": 5,
+        "errors": 7,
+        "cer": 0.2,
+        "hits": 4,
+        "extra": 1
+      },
+      "context_aug": {
+        "exact": 4,
+        "ocr_targets": 5,
+        "errors": 7,
+        "cer": 0.2,
+        "hits": 4,
+        "extra": 1
+      },
+      "context_balanced": {
+        "exact": 4,
+        "ocr_targets": 5,
+        "errors": 7,
+        "cer": 0.2,
+        "hits": 4,
+        "extra": 1
+      },
+      "adapter_aug": {
+        "exact": 4,
+        "ocr_targets": 5,
+        "errors": 7,
+        "cer": 0.2,
+        "hits": 4,
+        "extra": 1
+      },
+      "adapter_balanced": {
+        "exact": 4,
+        "ocr_targets": 5,
+        "errors": 7,
+        "cer": 0.2,
+        "hits": 4,
+        "extra": 1
+      }
+    }
+  },
+  "paired_external": {
+    "adapter": {
+      "fixed": 0,
+      "regressed": 5
+    },
+    "adapter_beam": {
+      "fixed": 0,
+      "regressed": 0
+    },
+    "linear_clean": {
+      "fixed": 1,
+      "regressed": 1
+    },
+    "linear_detected": {
+      "fixed": 2,
+      "regressed": 3
+    },
+    "linear_aug": {
+      "fixed": 2,
+      "regressed": 2
+    },
+    "linear_balanced": {
+      "fixed": 3,
+      "regressed": 4
+    },
+    "context_aug": {
+      "fixed": 2,
+      "regressed": 3
+    },
+    "context_balanced": {
+      "fixed": 3,
+      "regressed": 3
+    },
+    "adapter_aug": {
+      "fixed": 0,
+      "regressed": 1
+    },
+    "adapter_balanced": {
+      "fixed": 2,
+      "regressed": 3
+    }
+  }
+}

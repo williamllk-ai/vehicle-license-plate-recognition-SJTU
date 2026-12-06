@@ -1,0 +1,37 @@
+{
+  "selected": "beam",
+  "metrics": {
+    "adapter": {
+      "images": 147,
+      "hits": 146,
+      "extra_outputs": 2,
+      "ocr_targets": 147,
+      "exact": 108,
+      "edits": 72
+    },
+    "beam": {
+      "images": 147,
+      "hits": 146,
+      "extra_outputs": 2,
+      "ocr_targets": 147,
+      "exact": 109,
+      "edits": 68
+    },
+    "blend": {
+      "images": 147,
+      "hits": 146,
+      "extra_outputs": 2,
+      "ocr_targets": 147,
+      "exact": 107,
+      "edits": 74
+    },
+    "blend_beam": {
+      "images": 147,
+      "hits": 146,
+      "extra_outputs": 2,
+      "ocr_targets": 147,
+      "exact": 108,
+      "edits": 73
+    }
+  }
+}

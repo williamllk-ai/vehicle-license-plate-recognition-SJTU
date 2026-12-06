@@ -1,0 +1,9 @@
+.deps/
+.yolo/
+desktop-dist/
+__pycache__/
+data/
+prediction/
+*.log
+*.aux
+*.out

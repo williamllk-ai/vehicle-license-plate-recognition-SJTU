@@ -1,0 +1,14 @@
+{
+  "architecture": "context",
+  "crop_sources": [
+    "oracle",
+    "detector",
+    "geometry",
+    "blur"
+  ],
+  "balanced": false,
+  "train_crops": 3566,
+  "val_crops": 147,
+  "val_correct": 111,
+  "val_edits": 66
+}

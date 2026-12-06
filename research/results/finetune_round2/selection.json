@@ -1,0 +1,85 @@
+{
+  "selected": "linear_detected",
+  "validation": {
+    "adapter": {
+      "exact": 108,
+      "ocr_targets": 147,
+      "errors": 72,
+      "cer": 0.06997084548104957,
+      "hits": 146,
+      "extra": 2
+    },
+    "adapter_beam": {
+      "exact": 109,
+      "ocr_targets": 147,
+      "errors": 68,
+      "cer": 0.06608357628765792,
+      "hits": 146,
+      "extra": 2
+    },
+    "linear_clean": {
+      "exact": 114,
+      "ocr_targets": 147,
+      "errors": 60,
+      "cer": 0.05830903790087463,
+      "hits": 146,
+      "extra": 2
+    },
+    "linear_detected": {
+      "exact": 115,
+      "ocr_targets": 147,
+      "errors": 60,
+      "cer": 0.05830903790087463,
+      "hits": 146,
+      "extra": 2
+    },
+    "linear_aug": {
+      "exact": 115,
+      "ocr_targets": 147,
+      "errors": 60,
+      "cer": 0.05830903790087463,
+      "hits": 146,
+      "extra": 2
+    },
+    "linear_balanced": {
+      "exact": 115,
+      "ocr_targets": 147,
+      "errors": 60,
+      "cer": 0.05830903790087463,
+      "hits": 146,
+      "extra": 2
+    },
+    "context_aug": {
+      "exact": 114,
+      "ocr_targets": 147,
+      "errors": 61,
+      "cer": 0.05928085519922255,
+      "hits": 146,
+      "extra": 2
+    },
+    "context_balanced": {
+      "exact": 111,
+      "ocr_targets": 147,
+      "errors": 63,
+      "cer": 0.061224489795918366,
+      "hits": 146,
+      "extra": 2
+    },
+    "adapter_aug": {
+      "exact": 111,
+      "ocr_targets": 147,
+      "errors": 66,
+      "cer": 0.0641399416909621,
+      "hits": 146,
+      "extra": 2
+    },
+    "adapter_balanced": {
+      "exact": 111,
+      "ocr_targets": 147,
+      "errors": 65,
+      "cer": 0.06316812439261418,
+      "hits": 146,
+      "extra": 2
+    }
+  }
+}

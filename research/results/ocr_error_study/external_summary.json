@@ -1,0 +1,170 @@
+{
+  "selected": "beam",
+  "baseline": {
+    "images": 200,
+    "hits": 198,
+    "extra_outputs": 5,
+    "ocr_targets": 192,
+    "exact": 155,
+    "edits": 62
+  },
+  "candidate": {
+    "images": 200,
+    "hits": 198,
+    "extra_outputs": 5,
+    "ocr_targets": 192,
+    "exact": 160,
+    "edits": 56
+  },
+  "diagnosis": {
+    "detection": 2,
+    "ocr_even_on_annotated_crop": 27,
+    "crop_sensitive": 8
+  },
+  "repaired": 5,
+  "regressed": 0,
+  "unseen": {
+    "adapter": {
+      "images": 164,
+      "hits": 162,
+      "extra_outputs": 5,
+      "ocr_targets": 164,
+      "exact": 131,
+      "edits": 57
+    },
+    "beam": {
+      "images": 164,
+      "hits": 162,
+      "extra_outputs": 5,
+      "ocr_targets": 164,
+      "exact": 134,
+      "edits": 53
+    }
+  },
+  "groups": {
+    "blue": {
+      "adapter": {
+        "images": 90,
+        "hits": 90,
+        "extra_outputs": 0,
+        "ocr_targets": 90,
+        "exact": 61,
+        "edits": 42
+      },
+      "beam": {
+        "images": 90,
+        "hits": 90,
+        "extra_outputs": 0,
+        "ocr_targets": 90,
+        "exact": 66,
+        "edits": 36
+      }
+    },
+    "green": {
+      "adapter": {
+        "images": 95,
+        "hits": 95,
+        "extra_outputs": 4,
+        "ocr_targets": 91,
+        "exact": 87,
+        "edits": 4
+      },
+      "beam": {
+        "images": 95,
+        "hits": 95,
+        "extra_outputs": 4,
+        "ocr_targets": 91,
+        "exact": 87,
+        "edits": 4
+      }
+    },
+    "special": {
+      "adapter": {
+        "images": 5,
+        "hits": 4,
+        "extra_outputs": 1,
+        "ocr_targets": 5,
+        "exact": 4,
+        "edits": 7
+      },
+      "beam": {
+        "images": 5,
+        "hits": 4,
+        "extra_outputs": 1,
+        "ocr_targets": 5,
+        "exact": 4,
+        "edits": 7
+      }
+    },
+    "white": {
+      "adapter": {
+        "images": 3,
+        "hits": 2,
+        "extra_outputs": 0,
+        "ocr_targets": 3,
+        "exact": 0,
+        "edits": 9
+      },
+      "beam": {
+        "images": 3,
+        "hits": 2,
+        "extra_outputs": 0,
+        "ocr_targets": 3,
+        "exact": 0,
+        "edits": 9
+      }
+    },
+    "yellow": {
+      "adapter": {
+        "images": 7,
+        "hits": 7,
+        "extra_outputs": 0,
+        "ocr_targets": 3,
+        "exact": 3,
+        "edits": 0
+      },
+      "beam": {
+        "images": 7,
+        "hits": 7,
+        "extra_outputs": 0,
+        "ocr_targets": 3,
+        "exact": 3,
+        "edits": 0
+      }
+    }
+  },
+  "alternatives": {
+    "adapter": {
+      "images": 200,
+      "hits": 198,
+      "extra_outputs": 5,
+      "ocr_targets": 192,
+      "exact": 155,
+      "edits": 62
+    },
+    "beam": {
+      "images": 200,
+      "hits": 198,
+      "extra_outputs": 5,
+      "ocr_targets": 192,
+      "exact": 160,
+      "edits": 56
+    },
+    "blend": {
+      "images": 200,
+      "hits": 198,
+      "extra_outputs": 5,
+      "ocr_targets": 192,
+      "exact": 156,
+      "edits": 62
+    },
+    "blend_beam": {
+      "images": 200,
+      "hits": 198,
+      "extra_outputs": 5,
+      "ocr_targets": 192,
+      "exact": 160,
+      "edits": 58
+    }
+  }
+}

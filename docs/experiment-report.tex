@@ -1,0 +1,111 @@
+\documentclass[UTF8,11pt,a4paper,fontset=windows]{ctexart}
+\usepackage[margin=24mm,top=22mm,bottom=23mm]{geometry}
+\usepackage{booktabs,tabularx,graphicx,amsmath,xcolor,fancyhdr}
+\usepackage[unicode,hidelinks,pdfauthor={},pdftitle={车牌识别系统实验报告},pdfsubject={检测、识别与微调对照实验}]{hyperref}
+\definecolor{accent}{HTML}{14686A}
+\definecolor{ink}{HTML}{182E44}
+\ctexset{section={format=\Large\bfseries\color{ink},beforeskip=13pt,afterskip=8pt,afterindent=true}}
+\setlength{\headheight}{15pt}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{4pt}
+\renewcommand{\arraystretch}{1.3}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{accent}车牌识别系统}
+\fancyhead[R]{\small 实验报告}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\begin{document}
+\noindent{\small\bfseries\color{accent}检测 · 校正 · 序列识别}\par
+\vspace{4pt}
+\noindent{\Huge\bfseries\color{ink}车牌识别系统实验报告}\par
+\vspace{4pt}
+\noindent{\large 检测器替换、OCR 微调与错例分析}\par
+
+\section{实验任务与方法}
+
+系统从原图检测车牌，输出定位框及四角。透视矩阵仅用四点确定，将斜拍区域变换为固定方向的车牌裁片，再交给 OCR。角点偏移会让校正后的边缘压缩、拉伸，甚至截断字符，因此本实验同时评估定位、角点和整牌识别。颜色判断、字符分割与模板检索可在桌面界面查看，整牌识别以序列模型的输出为准。
+
+初版使用 HyperLPR3 的预训练检测和识别模型。研究版分别替换检测、识别两个模块。检测对照将 YOLO26n-Pose 改成四角输出，在 CCPD 上微调 12 轮。识别对照包括冻结原模型后训练残差时序卷积适配层，以及用相同卷积编码器接 BiGRU 或 Transformer，比较从零训练与合成裁片预训练。适配层在原模型的逐时间步分类分数上学习修正，保留已有的字符表征。
+
+\section{数据与评测方法}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}l l X@{}}
+\toprule
+数据 & 规模 & 用途 \\
+\midrule
+初版测试 & 63 张有牌、10 张无牌 & 核对基本识别及无牌误检 \\
+CCPD2019 & 892 / 147 / 161 张 & 训练、验证、留出复查，按完整号码分组划分 \\
+合成裁片 & 8,000 张 & BiGRU 与 Transformer 的预训练对照 \\
+外部图像 & 200 张，192 张有完整标注 & 整牌复查，另统计训练中未见号码的 164 张 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+定位命中以预测框和主车牌标注框的 IoU 至少为 0.5 为准。角点误差取匹配目标四角的平均距离，除以标注框对角线。OCR 单测输入标注四角裁片，以减少检测误差；端到端评测从原图开始，定位命中且完整号码一致才计为正确。字符错误率为
+\[
+\mathrm{CER}=\frac{\sum_i \mathrm{EditDistance}(\hat{y}_i,y_i)}
+{\sum_i |y_i|}.
+\]
+外部 200 张图只标了主要车牌，因此不报告整图的检测精确率。留出集和外部集均已用于诊断，后续数字按复查结果报告。上游预训练数据与本次样本的重叠情况未知。
+
+\newpage
+\section{模块对照与错例分析}
+
+\noindent\textbf{检测与校正。}在 CCPD 的 161 张留出图中，HyperLPR3 原检测器命中 159 张，归一化角点误差为 2.2\%；YOLO26n-Pose 命中 157 张，角点误差为 4.5\%。固定 OCR 适配层并使用同一透视变换时，整牌正确数由 112 张降到 81 张。此次更新后两个检测器的框命中接近，四角偏差却会继续传给识别，因此系统沿用原检测器。
+
+\noindent\textbf{识别模型。}固定为标注四角裁片，在 161 张留出图中，原 OCR 读对 85 张，适配层读对 111 张，CER 约从 13.6\% 降至 7.7\%。合成预训练后，BiGRU 从 0 张增至 58 张，Transformer 从 50 张增至 54 张。这两组使用同一小规模真图训练集，实验结果支持保留原模型特征并训练适配层。
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}X r r r@{}}
+\toprule
+端到端方案 & CCPD 验证 & CCPD 留出复查 & 外部复查 \\
+\midrule
+原检测 + 原 OCR & 90/147 & 81/161 & 149/192 \\
+原检测 + OCR 适配层 & 108/147 & 112/161 & 155/192 \\
+适配层 + 普通蓝牌格式解码 & 109/147 & 113/161 & 160/192 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\noindent\textbf{错例诊断。}外部复查中，适配层的 37 张错例有 2 张未命中主要车牌，8 张换用标注裁片后读对，其余 27 张在标注裁片上仍读错。这些结果让后续实验优先处理识别和解码，同时保留角点质量作为定位指标。
+
+\noindent\textbf{格式解码。}CTC 训练按所有可能对齐的概率和给目标字符串打分，
+\[
+P(y\mid x)=\sum_{\pi:\mathcal B(\pi)=y}\ \prod_t p_t(\pi_t\mid x).
+\]
+其中 $\mathcal B$ 合并连续重复标签，再去掉空白标签。前缀搜索分别累计以空白和非空白结束的路径概率，可区分连续重复预测与实际重复字符。对颜色和初读结果符合条件的普通蓝牌，搜索省级简称、发牌机关字母和五位序号组成的候选；分数过低时回退到原结果。外部复查多读对 5 张，均为蓝牌，主要车牌定位仍为 198/200。对训练中未见号码的 164 张，整牌正确数由 131 增至 134。
+
+\newpage
+\section{第二轮微调与版本选择}
+
+第二轮固定 HyperLPR3 特征提取层，从每个时间步取出 64 维特征。八组实验比较直接微调线性分类头、加入时序卷积支路和继续训练原适配层，并分别考察标注裁片、真实检测裁片、模拟角点偏移与模糊，以及省份频率加权。每组训练 24 轮，用命中裁片的验证表现挑检查点，再用 147 张验证原图选择配置。新识别头在端到端流程中只处理判为蓝色的裁片。
+
+\begin{center}
+\includegraphics[width=0.96\linewidth,height=0.30\textheight,keepaspectratio]{research/results/finetune_round2/comparison.png}
+
+\small 图 1\quad 第二轮各方案在验证与复查数据上的整牌正确率
+\end{center}
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}X r r r r@{}}
+\toprule
+方案 & CCPD 验证 & 留出复查 & 外部复查 & 未见号码 \\
+\midrule
+适配层 + 格式解码 & 109/147 & 113/161 & 160/192 & 134/164 \\
+线性头 + 真实检测裁片 & 115/147 & 113/161 & 159/192 & 132/164 \\
+线性头 + 省份频率加权 & 115/147 & 116/161 & 159/192 & 132/164 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+加入真实检测裁片的方案在验证集上多读对 6 张，与另外两组并列，按预设实验顺序选出。它在留出复查与上一版持平，在外部复查少读对 1 张，对未见号码少读对 2 张。省份加权组虽然在 CCPD 留出复查多读对 3 张，外部复查仍少 1 张。验证集的收益没有在复查中稳定复现，因此 Windows 程序默认使用适配层加格式解码，提供第二轮模型用于对照。
+
+\section{复现材料}
+
+仓库提供源码、模型权重、训练与评测汇总，以及使用说明。原始图像和含标注号码的清单另行保管。运行桌面程序或 Notebook 时可自行提供输入图片。后续若比较泛化效果，可补齐稀有牌型的完整标注，再准备一套未参与错例研究的新数据。
+\end{document}
+

@@ -1,0 +1,11 @@
+{
+  "architecture": "linear",
+  "crop_sources": [
+    "oracle"
+  ],
+  "balanced": false,
+  "train_crops": 892,
+  "val_crops": 147,
+  "val_correct": 113,
+  "val_edits": 61
+}
